@@ -1,0 +1,58 @@
+[
+    {
+        "nome": "branca de neve",
+        "ano": 1930,
+        "genero": "drama",
+        "nota": 5.0,
+        "favorito": false
+    },
+    {
+        "nome": "meu malvado favorito",
+        "ano": 2022,
+        "genero": "acao",
+        "nota": 7.0,
+        "favorito": false
+    },
+    {
+        "nome": "fogo na babilonia",
+        "ano": 2026,
+        "genero": "comedia",
+        "nota": 8.0,
+        "favorito": true
+    },
+    {
+        "nome": "Neura na neura",
+        "ano": 2009,
+        "genero": "drama",
+        "nota": 9.0,
+        "favorito": true
+    },
+    {
+        "nome": "pop",
+        "ano": 2030,
+        "genero": "drama",
+        "nota": 5.5,
+        "favorito": false
+    },
+    {
+        "nome": "resk",
+        "ano": 2020,
+        "genero": "comedia",
+        "nota": 10.0,
+        "favorito": false
+    },
+    {
+        "nome": "la casa de papelao",
+        "ano": 2004,
+        "genero": "acao",
+        "nota": 0.0,
+        "favorito": false
+    },
+    {
+        "nome": "goku",
+        "ano": 1900,
+        "genero": "acao",
+        "nota": 2.5,
+        "favorito": false
+    }
+]
